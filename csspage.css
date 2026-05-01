@@ -1,0 +1,73 @@
+body {
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 350px;
+    background-color: rgb(29, 29, 29);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.display {
+    text-align: right;
+    padding: 20px;
+    height: 60px;
+    font-size: 2rem;
+    background-color: rgb(64, 109, 64);
+    color: #1a1a1a;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.btn {
+    height: 70px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background-color: #444;
+    color: white;
+    transition: background-color 0.2s ease; /* Smooth color change */
+}
+
+/* HOVER EFFECTS */
+.btn:hover {
+    background-color: #666; /* Lightens the button on hover */
+}
+
+.operator:hover {
+    background-color: #ff9f0a;
+}
+
+#allclear {
+    background-color: gold;
+    color: black;
+}
+
+#allclear:hover {
+    background-color: #e6c300;
+}
+
+#equals {
+    background-color: #2ecc71;
+    grid-row: span 2; /* Makes the equals button taller */
+    height: 100%;
+}
+
+#equals:hover {
+    background-color: #27ae60;
+}
